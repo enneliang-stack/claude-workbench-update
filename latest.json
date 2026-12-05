@@ -1,18 +1,23 @@
 {
     "app":  "claude-workbench",
-    "version":  "1.2.137",
-    "publishedAt":  "2026-12-05T16:50:08Z",
-    "notes":  "统一客户端 1.2.137\n\n- Windows 通知来源统一显示为 Claude，通知图标改为工作台橙色图标；任务完成、权限提醒、托盘提示和通知设置里的 Electron 名称/蓝色图标一并修正。\n- 使用系统标准的 AppUserModelId 注册，不改 Electron 通知快捷方式的文件路径和激活 CLSID，点击通知回到工作台的行为保持不变。\n- 更新后如果旧通知仍显示 Electron，属于历史记录；新的通知生效，必要时重启一次工作台或电脑刷新通知缓存。",
+    "version":  "1.2.138",
+    "publishedAt":  "2026-12-05T17:08:51Z",
+    "notes":  "统一客户端 1.2.138\n\n- 输入框内容未超过最大高度时隐藏右侧滚动条，空内容或短内容不再出现多余的滑条；超过最大高度后恢复滚动。\n- Windows 通知来源统一显示为 Claude，图标改为工作台橙色图标；任务完成、权限提醒、托盘提示和通知设置里的 Electron 名称/蓝色图标一并修正。\n- 使用系统标准的 AppUserModelId 注册，不改 Electron 通知快捷方式的文件路径和激活 CLSID，点击通知回到工作台的行为保持不变。",
     "patch":  {
                   "fromVersion":  "1.0.0",
-                  "url":  "patch-1.2.137.zip",
-                  "size":  4378199,
-                  "sha256":  "99606dc149ab0a185636b19f96c5f0bc2f6ac2b706bd302c29919c1c7f72a316"
+                  "url":  "patch-1.2.138.zip",
+                  "size":  4378253,
+                  "sha256":  "b8be21f0b9cd6c133c780fc8a955ead2004f89f035554094deb8a14258cd0b62"
               },
     "claudeCode":  {
                        "version":  "2.1.332"
                    },
     "releases":  [
+                     {
+                         "version":  "1.2.138",
+                         "date":  "2026-12-06",
+                         "notes":  "统一客户端 1.2.138\n\n- 输入框内容未超过最大高度时隐藏右侧滚动条，空内容或短内容不再出现多余的滑条；超过最大高度后恢复滚动。\n- Windows 通知来源统一显示为 Claude，图标改为工作台橙色图标；任务完成、权限提醒、托盘提示和通知设置里的 Electron 名称/蓝色图标一并修正。\n- 使用系统标准的 AppUserModelId 注册，不改 Electron 通知快捷方式的文件路径和激活 CLSID，点击通知回到工作台的行为保持不变。"
+                     },
                      {
                          "version":  "1.2.137",
                          "date":  "2026-12-06",
