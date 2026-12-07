@@ -1,18 +1,23 @@
 {
     "app":  "claude-workbench",
-    "version":  "1.2.145",
-    "publishedAt":  "2026-12-07T14:24:00Z",
-    "notes":  "统一客户端 1.2.145\n\n- Windows 桌宠使用 DeepSeek 鱼形图标，窗口标题和程序描述显示为「DeepSeek桌宠」。支持已安装的桌宠 0.3.8 和 0.4.7。\n- 更新包仅添加桌宠图标和应用脚本，沿用本机桌宠运行时。",
+    "version":  "1.2.146",
+    "publishedAt":  "2026-12-07T15:14:45Z",
+    "notes":  "统一客户端 1.2.146\n\n- 修复 Windows 任务管理器中桌宠进程组和子进程仍显示 Electron 名称和旧图标的问题。桌宠使用独立的「DeepSeek桌宠.exe」启动入口，沿用已安装的运行时。",
     "patch":  {
                   "fromVersion":  "1.0.0",
-                  "url":  "patch-1.2.145.zip",
-                  "size":  4840492,
-                  "sha256":  "6bd74962d9fb6de1d6ef12b1ec496c26b8f1330fe972d01c6bfe512514b85e3b"
+                  "url":  "patch-1.2.146.zip",
+                  "size":  4841670,
+                  "sha256":  "349320250cf3b960dbae5bab30a8d4dec07faddcd3a58cbc626b4ef26b35337d"
               },
     "claudeCode":  {
                        "version":  "2.1.332"
                    },
     "releases":  [
+                     {
+                         "version":  "1.2.146",
+                         "date":  "2026-12-07",
+                         "notes":  "统一客户端 1.2.146\n\n- 修复 Windows 任务管理器中桌宠进程组和子进程仍显示 Electron 名称和旧图标的问题。桌宠使用独立的「DeepSeek桌宠.exe」启动入口，沿用已安装的运行时。"
+                     },
                      {
                          "version":  "1.2.145",
                          "date":  "2026-12-07",
