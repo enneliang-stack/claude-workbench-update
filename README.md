@@ -1,8 +1,16 @@
 # Claude 工作台 Windows 客户端
 
-已有工作台可以在客户端内检查更新，也可以[下载 1.2.166 离线更新包](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/Claude工作台一键更新_1.2.166.zip)，解压后双击「一键更新.cmd」。
+## 更新到 1.2.167
 
-首次安装请到 [1.2.148 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.148) 下载 `ClaudeWorkbench-Setup-1.2.148.exe`，运行前核对发布页中的 SHA-256。安装完成后，在客户端内检查更新即可升级到 1.2.166。
+先保存工作，等待运行中的任务结束。更新会关闭并重新打开工作台。
+
+- **能看到更新按钮**时，点击「更新 v1.2.167」并确认。
+- **旧版没有更新按钮**时，先双击安装目录中的「检查更新.cmd」。如果仍然失败，请[下载 1.2.167 离线更新包](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/Claude工作台一键更新_1.2.167.zip)，完整解压到单独的文件夹，再双击「一键更新.cmd」。如果装在自定义目录或装了多个工作台，请将包含 `claude-gui` 的安装文件夹拖到「一键更新.cmd」上。
+- **只想恢复旧版的在线检查**时，可[下载更新地址修复工具](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/workbench-update-repair.zip)。解压后运行「修复工作台更新.cmd」，选中安装目录，再刷新桌面窗口。工具会备份原配置，只替换已知的旧镜像地址。修复后仍需联网下载更新。
+
+1.2.167 起，桌面版左下角可以手动检查工作台更新。直连失败时会自动尝试 GitHub 备用接口。两个地址都无法访问时，可以用上面的离线包。
+
+首次安装请到 [1.2.148 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.148) 下载 `ClaudeWorkbench-Setup-1.2.148.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
 
 如果之前用过其他服务，又曾在旧安装器中跳过密钥设置，请在开始对话前打开「设置 DeepSeek API」，手动替换预填内容，保存自己的 DeepSeek 密钥。更新无法判断历史密钥的来源。
 
@@ -10,3 +18,10 @@
 
 - `latest.json` 包含客户端版本、更新说明、补丁地址和校验值。
 - `patch-x.y.z.zip` 是从 1.0.0 起可用的累计补丁，由更新程序自动校验和安装。
+
+## 下载文件校验
+
+| 文件 | SHA-256 |
+| --- | --- |
+| Claude工作台一键更新_1.2.167.zip | `f6ebdc0836c90750c341a36090c08fb3d4f549f85d4cec9292ee65a7afc9b886` |
+| workbench-update-repair.zip | `5c6b8d728c13e338777508f0d98f093995479c97fc4d1d13a973473eb441b0ee` |
