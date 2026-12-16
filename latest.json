@@ -1,18 +1,23 @@
 {
   "app": "claude-workbench",
-  "version": "1.2.169",
-  "publishedAt": "2026-12-16T11:23:47Z",
-  "notes": "统一客户端 1.2.169\n\n- 工作台在启动和联网恢复时自动检查更新。平时不显示检查按钮，检测到新版本才显示更新入口。\n- 网络异常时会在后台自动重试。GitHub 直连和备用接口都失败时，会尝试通过 Windows 系统网络设置读取官方清单。\n- 累计更新包含此前的浏览器优化和更新地址修复。无法在线检查的旧版可以直接使用本版离线更新包，无需逐版升级。",
+  "version": "1.2.170",
+  "publishedAt": "2026-12-16T13:18:04Z",
+  "notes": "统一客户端 1.2.170\n\n- Claude Code CLI 查询官方版本失败时，会通过 Windows 系统网络设置重试。下次查询会优先使用刚刚成功的连接方式，不改用户代理设置。\n- 修复网络失败时把旧缓存或工作台清单中的参考版本误显示为最新版的问题。WinGet 安装的 CLI 会同时查询官方和 WinGet，按 WinGet 实际提供的版本提示升级。\n- 只更新工作台，Claude Code CLI 仍由用户手动升级。",
   "patch": {
     "fromVersion": "1.0.0",
-    "url": "patch-1.2.169.zip",
-    "size": 5366140,
-    "sha256": "c4a261b361d15eaa98447e08c31e459e9681878c33cefe73e5659da650fdefcb"
+    "url": "patch-1.2.170.zip",
+    "size": 5366168,
+    "sha256": "7b2a5c8c14ca0cca9b959900b92286672c17abf3bd4d73352090bb8edc7495a2"
   },
   "claudeCode": {
     "version": "2.1.341"
   },
   "releases": [
+    {
+      "version": "1.2.170",
+      "date": "2026-12-16",
+      "notes": "统一客户端 1.2.170\n\n- Claude Code CLI 查询官方版本失败时，会通过 Windows 系统网络设置重试。下次查询会优先使用刚刚成功的连接方式，不改用户代理设置。\n- 修复网络失败时把旧缓存或工作台清单中的参考版本误显示为最新版的问题。WinGet 安装的 CLI 会同时查询官方和 WinGet，按 WinGet 实际提供的版本提示升级。\n- 只更新工作台，Claude Code CLI 仍由用户手动升级。"
+    },
     {
       "version": "1.2.169",
       "date": "2026-12-16",
