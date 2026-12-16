@@ -1,18 +1,18 @@
 # Claude 工作台 Windows 客户端
 
-## 更新到 1.2.172
+## 更新到 1.2.173
 
 先保存工作，等待运行中的任务结束。更新会关闭并重新打开工作台。
 
-- **能看到更新按钮**时，点击「更新 v1.2.172」并确认。
-- **旧版没有更新按钮**时，先双击安装目录中的「检查更新.cmd」。如果仍然失败，请[下载 1.2.172 离线更新包](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/Claude工作台一键更新_1.2.172.zip)，完整解压到单独的文件夹，再双击「一键更新.cmd」。如果装在自定义目录或装了多个工作台，请将包含 `claude-gui` 的安装文件夹拖到「一键更新.cmd」上。
+- **能看到更新按钮**时，点击「更新 v1.2.173」并确认。
+- **旧版没有更新按钮**时，先双击安装目录中的「检查更新.cmd」。如果仍然失败，请[下载 1.2.173 离线更新包](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/Claude工作台一键更新_1.2.173.zip)，完整解压到单独的文件夹，再双击「一键更新.cmd」。如果装在自定义目录或装了多个工作台，请将包含 `claude-gui` 的安装文件夹拖到「一键更新.cmd」上。
 - **只想恢复旧版的在线检查**时，可[下载更新地址修复工具](https://raw.githubusercontent.com/enneliang-stack/claude-workbench-update/main/workbench-update-repair.zip)。解压后运行「修复工作台更新.cmd」，选中安装目录，再刷新桌面窗口。工具会备份原配置，只替换已知的旧镜像地址。修复后仍需联网下载更新。
 
 1.2.169 起，桌面主窗口启动和恢复联网时会自动检查更新。只有检测到新版时才显示更新入口。网络异常会在后台重试。
 
-1.2.172 修复手机连接电脑时切换会话后重复上传的问题。发送准备期间撤下的截图和对话引用不会随旧消息发出。云解析失败后，工作台仅恢复原会话空闲进程的回收计时。
+1.2.173 修复部分网络下检测不到工作台更新或提示读取失败的问题。更新清单依次尝试多个国内可用代理、GitHub 接口和直连；下载补丁前先对各节点测速，优先使用最快的可用线路，失败时自动回退其他节点。下载后仍校验 SHA-256。
 
-已分别在 Windows PowerShell 5.1 和 PowerShell 7 的隔离安装目录中验证从 1.2.170 和 1.2.171 直接更新到 1.2.172。
+已分别在 Windows PowerShell 5.1 和 PowerShell 7 中验证 1.2.173 的清单多线路回退与补丁节点测速；旧版更新器可在隔离目录将 1.2.172 升级到 1.2.173。
 
 首次安装请到 [1.2.170 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.170) 下载 `ClaudeWorkbench-Setup-1.2.170.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
 
@@ -27,5 +27,5 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| Claude工作台一键更新_1.2.172.zip | `67b5c14ea54f012bcf695f0b516ae4323e98b2a67bc5d6131588a0e73aa45857` |
+| Claude工作台一键更新_1.2.173.zip | `c13f2b54836065d58d44fbb251d7e4d9e650512589f1e912a3a314bd5374be8f` |
 | workbench-update-repair.zip | `5c6b8d728c13e338777508f0d98f093995479c97fc4d1d13a973473eb441b0ee` |
