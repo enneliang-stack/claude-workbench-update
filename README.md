@@ -12,7 +12,7 @@
 
 离线包可以直接跨版本安装。本次用 1.2.21、1.2.80、1.2.100、1.2.138、1.2.166、1.2.167、1.2.168 和 1.2.169 的历史补丁分别验证了直升至 1.2.170。
 
-首次安装请到 [1.2.148 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.148) 下载 `ClaudeWorkbench-Setup-1.2.148.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
+首次安装请到 [1.2.170 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.170) 下载 `ClaudeWorkbench-Setup-1.2.170.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
 
 如果之前用过其他服务，又曾在旧安装器中跳过密钥设置，请在开始对话前打开「设置 DeepSeek API」，手动替换预填内容，保存自己的 DeepSeek 密钥。更新无法判断历史密钥的来源。
 
