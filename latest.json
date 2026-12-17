@@ -1,18 +1,23 @@
 {
     "app":  "claude-workbench",
-    "version":  "1.2.174",
-    "publishedAt":  "2026-12-16T17:27:10Z",
-    "notes":  "统一客户端 1.2.174\n\n- 更新线路扩充：官方更新清单和补丁新增 ghproxy.imciel.com、ghproxy.monkeyray.net、gh-proxy.cc 三个代理节点，补丁下载另加 jsDelivr CDN 节点；任一线路不通会继续尝试下一条。\n- 下载补丁测速时优先选最快的可用节点，代理和 CDN 全部不可用时才探测直连，避免在直连不通的网络里白等超时；个别节点拒绝分段请求时会自动改读开头一段再测速。\n- 更新清单不使用会缓存的 CDN，避免把旧版本误显示为最新；下载后仍校验 SHA-256。\n- 只更新工作台，Claude Code CLI 仍由用户手动升级。",
+    "version":  "1.2.175",
+    "publishedAt":  "2026-12-17T03:35:11Z",
+    "notes":  "统一客户端 1.2.175\n\n- 修复代理软件关闭后残留的 HTTP(S)_PROXY、ALL_PROXY 和 NODE_USE_ENV_PROXY 环境变量导致对话卡住、更新检测失败及本机功能异常：外部请求在代理不可用时自动回退直连，本机回环请求始终直连；代理可用时仍按原方式使用代理，NO_PROXY 继续生效。\n- 更新器读取更新清单、测速和下载补丁改用系统自带 curl，可绕开单个不可达 IP，避免 Windows PowerShell 5.1 在坏 IP 上耗尽超时；系统代理失效时自动回退直连，没有 curl 的老系统仍走原 PowerShell 通道。\n- 代理恢复后会自动重新使用代理；更新清单读取、手机安装包下载和桌宠余额查询不再被残留代理阻断。\n- 只更新工作台，Claude Code CLI 仍由用户手动升级。",
     "patch":  {
                   "fromVersion":  "1.0.0",
-                  "url":  "patch-1.2.174.zip",
-                  "size":  5313262,
-                  "sha256":  "3af51c768a3572fd34571b80a436655b3d92ba71dcfc1c711728f525ad9836ef"
+                  "url":  "patch-1.2.175.zip",
+                  "size":  5323249,
+                  "sha256":  "77b0f3b0db84dba8a2a3522fb6aca3d664699601187799dc2ac56d60e2909e0c"
               },
     "claudeCode":  {
                        "version":  "2.1.341"
                    },
     "releases":  [
+                     {
+                         "version":  "1.2.175",
+                         "date":  "2026-12-17",
+                         "notes":  "统一客户端 1.2.175\n\n- 修复代理软件关闭后残留的 HTTP(S)_PROXY、ALL_PROXY 和 NODE_USE_ENV_PROXY 环境变量导致对话卡住、更新检测失败及本机功能异常：外部请求在代理不可用时自动回退直连，本机回环请求始终直连；代理可用时仍按原方式使用代理，NO_PROXY 继续生效。\n- 更新器读取更新清单、测速和下载补丁改用系统自带 curl，可绕开单个不可达 IP，避免 Windows PowerShell 5.1 在坏 IP 上耗尽超时；系统代理失效时自动回退直连，没有 curl 的老系统仍走原 PowerShell 通道。\n- 代理恢复后会自动重新使用代理；更新清单读取、手机安装包下载和桌宠余额查询不再被残留代理阻断。\n- 只更新工作台，Claude Code CLI 仍由用户手动升级。"
+                     },
                      {
                          "version":  "1.2.174",
                          "date":  "2026-12-17",
