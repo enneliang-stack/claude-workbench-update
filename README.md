@@ -12,9 +12,9 @@
 
 1.2.175 修复代理软件关闭后残留的 HTTP(S)_PROXY、ALL_PROXY 和 NODE_USE_ENV_PROXY 环境变量导致对话卡住、更新检测失败和本机功能异常：外部请求在代理不可用时自动回退直连，本机回环请求始终直连；代理可用时仍按原方式使用代理，NO_PROXY 继续生效。更新器读取清单、测速和下载补丁改用系统自带 curl，绕开单个不可达 IP，系统代理失效时自动回退直连。
 
-已分别在 Windows PowerShell 5.1 和 PowerShell 7 中验证 1.2.175 的残留代理回退与更新器 curl 通道；旧版 1.2.174 更新器可在隔离目录将 1.2.174 升级到 1.2.175。
+已分别在 Windows PowerShell 5.1 和 PowerShell 7 中验证 1.2.175 的残留代理回退与更新器 curl 通道；旧版 1.2.174 更新器可在隔离目录将 1.2.174 升级到 1.2.175；完整安装包已同步更新到 1.2.175。
 
-首次安装请到 [1.2.170 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.170) 下载 `ClaudeWorkbench-Setup-1.2.170.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
+首次安装请到 [1.2.175 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.175) 下载 `ClaudeWorkbench-Setup-1.2.175.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级。
 
 如果之前用过其他服务，又曾在旧安装器中跳过密钥设置，请在开始对话前打开「设置 DeepSeek API」，手动替换预填内容，保存自己的 DeepSeek 密钥。更新无法判断历史密钥的来源。
 
@@ -27,5 +27,6 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
+| ClaudeWorkbench-Setup-1.2.175.exe | `63a0be4737ae8f5d921df7f3a3fb1a2156538d40a34639e5132de20228ab1194` |
 | Claude工作台一键更新_1.2.175.zip | `1d242b00992c0b5bbcb7ff176aced914dd26210f1897ded58b787481e7a56440` |
 | workbench-update-repair.zip | `5c6b8d728c13e338777508f0d98f093995479c97fc4d1d13a973473eb441b0ee` |
