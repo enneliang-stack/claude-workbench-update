@@ -1,18 +1,23 @@
 {
     "app":  "claude-workbench",
-    "version":  "1.2.188",
-    "publishedAt":  "2026-12-21T15:40:20Z",
-    "notes":  "统一客户端 1.2.188\n\n- 修复上下文自动压缩后，模型不再输出运行过程中的阶段性说明的问题：在压缩摘要续跑消息末尾追加固定的阶段进度提醒，并明确优先于续跑消息里的“不要铺垫”措辞；系统提示同步注明压缩或自动续跑后同样适用，旧会话快照也会自动恢复为新文案。\n- 提醒只改写压缩摘要那一条消息，不逐轮、不逐工具调用注入，不改 CLI 原文和转录，结果固定且不破坏前缀缓存；只匹配压缩摘要的稳定开头，匹配不到时原样放行。\n- 手机本机模式同步该修复。更新并重启工作台后生效。",
+    "version":  "1.2.189",
+    "publishedAt":  "2026-12-21T15:55:36Z",
+    "notes":  "统一客户端 1.2.189\n\n- 修复终端直接运行 claude 时 Pro 档位（deepseek-v4-pro[1m]）自动压缩窗口与客户端不一致的问题：启动时会把 ~/.claude/settings.json 的 modelSettings.deepseek-flash 和 modelSettings.deepseek-v4-pro 都对齐为 545,000，已有旧值会修正，其他字段和其他服务商保持不变。\n- 手机本机模式同步写入 Flash/Pro 两档的压缩窗口配置。\n- 更新并重启工作台后生效。",
     "patch":  {
                   "fromVersion":  "1.0.0",
-                  "url":  "patch-1.2.188.zip",
-                  "size":  6395398,
-                  "sha256":  "0447556d7efd38e248be571738b1274e7e763b3c696d74383a7f670bb5b8ad01"
+                  "url":  "patch-1.2.189.zip",
+                  "size":  6395271,
+                  "sha256":  "9ac946a76a42f162024ff012573262047606f6696c35bc766189b789a0a97a93"
               },
     "claudeCode":  {
                        "version":  "2.1.353"
                    },
     "releases":  [
+                     {
+                         "version":  "1.2.189",
+                         "date":  "2026-12-21",
+                         "notes":  "统一客户端 1.2.189\n\n- 修复终端直接运行 claude 时 Pro 档位（deepseek-v4-pro[1m]）自动压缩窗口与客户端不一致的问题：启动时会把 ~/.claude/settings.json 的 modelSettings.deepseek-flash 和 modelSettings.deepseek-v4-pro 都对齐为 545,000，已有旧值会修正，其他字段和其他服务商保持不变。\n- 手机本机模式同步写入 Flash/Pro 两档的压缩窗口配置。\n- 更新并重启工作台后生效。"
+                     },
                      {
                          "version":  "1.2.188",
                          "date":  "2026-12-21",
