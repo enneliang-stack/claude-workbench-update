@@ -17,9 +17,9 @@
 - 输入框单次最多图片数量从 5 张放宽到 8 张，电脑端、手机页与手机本机服务端同步（配套 Android 2.4.263 重要更新）。
 - 更新并重启工作台后生效。
 
-本次提供累计补丁、独立桌宠更新包和离线更新包，完整安装包仍为 1.2.175。
+本次提供累计补丁、独立桌宠更新包、离线更新包和完整安装包（1.2.215，约 697MB，内置 Claude Code 2.1.356 和桌宠 0.4.8）。
 
-首次安装请到 [1.2.175 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.175) 下载 `ClaudeWorkbench-Setup-1.2.175.exe`，运行前核对发布页中的 SHA-256。安装后按上面的步骤升级到 1.2.215。
+首次安装请到 [1.2.215 完整安装包发布页](https://github.com/enneliang-stack/claude-workbench-update/releases/tag/v1.2.215) 下载 `ClaudeWorkbench-Setup-1.2.215.exe`，运行前核对发布页中的 SHA-256。安装包已内置 1.2.215，装好后直接使用。
 
 如果之前用过其他服务，又曾在旧安装器中跳过密钥设置，请在开始对话前打开「设置 DeepSeek API」，手动替换预填内容，保存自己的 DeepSeek 密钥。更新无法判断历史密钥的来源。
 
@@ -33,7 +33,7 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| ClaudeWorkbench-Setup-1.2.175.exe | `63a0be4737ae8f5d921df7f3a3fb1a2156538d40a34639e5132de20228ab1194` |
+| ClaudeWorkbench-Setup-1.2.215.exe | `24127c3ffcc22c7ed8d9cc3122d40feea02810e30a847ea5f264268a1193cc6e` |
 | Claude工作台一键更新_1.2.215.zip | `1cc1908ef8d75abf77585b2a965a8d966212b392bda1c371d9632189ed4441d4` |
 | dsh-pet-0.4.8.zip | `8e18979c4d890e4a08ad28fbd7b0030a10156d7632b79cff783769e718e454af` |
 | patch-1.2.215.zip | `2e6f49316b33f8028bdbb94850a79b9d52bee9dfbca29d52fb0c81a4b04f890d` |
